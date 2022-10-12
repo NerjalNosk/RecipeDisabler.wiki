@@ -1,18 +1,18 @@
-**What is this mod?**
+### What is this mod?
 
 > This mod aims to allow disabling recipes without having to use shabby scripting methods as do implement KubeJs or CraftTweaker.
 
-**How does it work?**
+### How does it work?
 
 > Rather than removing the recipes, I prevent them to be loaded from the beginning. As recipes are, by default, loaded as resources (the very same way it would load datapacks' recipes), I only have to plug myself into the vanilla resource loader and cancel reading the targeted recipes.
 
-**Why?**
+### Why?
 
 > Why not?
 > 
 > Also I missed being able to easily disable recipes as the [LibCD](https://github.com/CottonMC/LibCD) mod, so... here I am.
 
-**What do I do if there is a problem with this mod?**
+### What do I do if there is a problem with this mod?
 
 > While the first thing I would say is to [open an issue](https://github.com/NerjalNosk/RecipeDisabler/issues/new/choose), I'd still like to first divide it all in multiple type of problems.
 > * The "I don't get it" problem
@@ -27,6 +27,6 @@
 > * The "My game crashes" problem
 >   * Please refer to your crashlog ; if there is none, clear your mod folder and redownload **every single mod** (yes, I know, that might be a lot), and make sure to do it *from the right sources* (most often it will be [CurseForge](https://www.curseforge.com/minecraft/mc-mods), [Modrinth](https://modrinth.com/mods), or directly [GitHub](https://github.com)) ; otherwise, please track down the issue: are you sure it comes from my mod? If you are certain, then please proceed to [opening an issue](https://github.com/NerjalNosk/RecipeDisabler/issues/new/choose), and don't forget to give as well your logs and crashlogs, which I'd need to track down the real source of the issue.
 
-**Any other question?**
+### Any other question?
 
 > Don't hesitate to ask in the [discussions](../discussions) tab! Interesting/repetitive questions might as well get to be answered here.
