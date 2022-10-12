@@ -1,0 +1,1 @@
+RecipeDisabler is a [Minecraft](https://www.minecraft.net)(:registered:) Fabric(:registered:) mod, developed and maintained by [Nerjal Nosk](https://github.com/NerjalNosk) since the 19th of June, 2022, for Minecraft version 1.18.2 and over.
